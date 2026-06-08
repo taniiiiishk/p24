@@ -204,16 +204,16 @@ b =23
 #     print("they are vowel")
 # else:
 #     print("they are consonant")
-marks = int(input("Tell me your number: "))
+# marks = int(input("Tell me your number: "))
 
-if marks >= 90 and marks <= 100:
-    print("A-grade")
+# if marks >= 90 and marks <= 100:
+#     print("A-grade")
 
-elif marks >= 75 and marks <= 89:
-    print("B-grade")
+# elif marks >= 75 and marks <= 89:
+#     print("B-grade")
 
-elif marks >= 50 and marks <= 74:
-    print("C-grade")
+# elif marks >= 50 and marks <= 74:
+#     print("C-grade")
 
-else:
-    print("Fail")
+# else:
+#     print("Fail")

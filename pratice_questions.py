@@ -251,4 +251,36 @@
 
 # print( fact)
 
+"""
+Q1. Write a program that takes a number as input and prints
+    whether it is positive, negative, or zero.
+
+
+num = int(input("tell me your number :- "))
+
+if num >0:
+    print("positive number")
+elif num<0:
+    print("negative number")
+else :
+    print('zero')"""
+
+
+"""
+Q2. Write a program that takes two numbers as input and prints
+    the greater one. If both are equal, print "Both are equal".
+
+"""
+
+"""num = int(input("tell me your 1st no."))
+num2= int(input("tell me your 2nd no."))
+
+if num > num2 :
+    print("num is greater than num2")
+elif num<num2:
+    print("num2 is gratere than num")
+else:
+    print('both are equal')
+"""
+
 
