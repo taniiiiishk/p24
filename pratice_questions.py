@@ -284,3 +284,111 @@ else:
 """
 
 
+"""Q3. Take a number as input. If it is even, print "Even".
+    If it is odd, print "Odd".
+
+    Sample Input : 4
+    Sample Output: Even
+
+    Sample Input : 9
+    Sample Output: Odd"""
+
+"""num = int(input("tell me your number :- " ))
+
+if num % 2 == 0:
+    print("no is even")
+else :
+    print("no is odd")"""
+
+"""
+Q4. Write a program that takes a person's age as input.
+    If age is 18 or above, print "You can vote".
+    Otherwise print "You cannot vote".
+
+    Sample Input : 20
+    Sample Output: You can vote
+
+    Sample Input : 15
+    Sample Output: You cannot vote
+"""
+
+"""age = int(input("tell me your age"))
+if age >18 :
+    print("you can vote")
+else :
+    print(f"you can vote after {18-age} years")"""
+
+
+"""Q5. Print all numbers from 1 to 20 using a loop.
+
+    Sample Output: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20"""
+
+
+# for i in range (1,21,1):
+#     print(i)
+
+"""
+Q6. Print all even numbers from 1 to 50 using a loop.
+
+    Sample Output: 2 4 6 8 10 12 14 16 18 20 22 24 26 28 30 32 34 36 38 40 42 44 46 48 50"""
+
+# for i in range(2,51,2):
+#     print(i)
+
+"""Q7. Take a number n as input and print its multiplication
+    table (from 1 to 10).
+
+    Sample Input : 5
+    Sample Output:
+    5 x 1  = 5
+    5 x 2  = 10
+    5 x 3  = 15
+    5 x 4  = 20
+    5 x 5  = 25
+    5 x 6  = 30
+    5 x 7  = 35
+    5 x 8  = 40
+    5 x 9  = 45
+    5 x 10 = 50
+"""
+# n= int(input("tell me your number"))
+# for i in range (1,11):
+#     print(f"{n} x {i} = {n*i}")
+
+"""
+Q8. Write a program that takes 5 numbers one by one using a
+    loop and prints their sum at the end.
+
+    Sample Input : 10 20 30 40 50
+    Sample Output: Sum = 150"""
+# sum = 0 
+# num = int(input("tell me your number"))
+# for i in range (1,num+1):
+#     sum += num
+#     print("Sum =", sum)
+
+"""Q9. Take a number as input and print whether it is divisible
+    by both 3 and 5, only by 3, only by 5, or by neither.
+
+    Sample Input : 15
+    Sample Output: Divisible by both 3 and 5
+
+    Sample Input : 9
+    Sample Output: Divisible by 3 only
+
+    Sample Input : 10
+    Sample Output: Divisible by 5 only
+
+    Sample Input : 7
+    Sample Output: Not divisible by 3 or 5"""
+
+# num = int(input("tell me your number "))
+# if num %5==0 and num %3==0:
+#     print("no is divisible by both 3 and 5 ")
+# elif num%5==0 :
+#     print("no is divisible by 5")
+# elif num%3==0:
+#     print("no is divisible by 3")
+# else :
+#     print("no is divisible by none")
+
