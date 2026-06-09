@@ -392,3 +392,20 @@ Q8. Write a program that takes 5 numbers one by one using a
 # else :
 #     print("no is divisible by none")
 
+"""
+Q11. Write a program that takes a number as input and checks
+     if it is a prime number or not.
+
+     Sample Input : 7
+     Sample Output: Prime
+
+     Sample Input : 12
+     Sample Output: Not Prime"""
+
+num = int(input("tell me your number"))
+if num<=1:
+    print("nor prime")
+
+else :
+    print("prime")
+    
