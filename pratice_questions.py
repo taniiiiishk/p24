@@ -402,10 +402,205 @@ Q11. Write a program that takes a number as input and checks
      Sample Input : 12
      Sample Output: Not Prime"""
 
-num = int(input("tell me your number"))
-if num<=1:
-    print("nor prime")
+# num = int(input("tell me your number"))
+# if num<=1:
+#     print("nor prime")
 
-else :
-    print("prime")
-    
+# else :
+#     print("prime")
+"""
+Q12. Take a number n as input. Print the sum of all digits
+     of that number.
+
+     Sample Input : 1234
+     Sample Output: 10
+
+     Sample Input : 9075
+     Sample Output: 21
+"""
+
+# num = int(input("tell me yuor no. -: "))
+
+# sum =0
+
+# while num > 0 :
+#     digit  = num%10 
+#     sum += digit
+#     num = num//10
+# print("sum=" , sum)
+
+"""
+Q13. Write a program that takes a number and prints all its
+     factors.
+
+     Sample Input : 12
+     Sample Output: 1 2 3 4 6 12
+
+     Sample Input : 7
+     Sample Output: 1 7"""
+# n = int(input("tell me your number:- "))
+# for i in range (1,n+1):
+#     if n%i ==0:
+#         print(i)
+
+
+# n = int(input("tell me your no> -:"))
+# for i in range (1,n+1):
+#     if n%i == 0 :
+#         print(i)
+
+
+# n= int(input("tell me your no. -;"))
+# for i in range(1,n+1):
+#     if n%i == 0:
+#         print(i)
+
+"""
+Q12. Take a number n as input. Print the sum of all digits
+     of that number.
+
+     Sample Input : 1234
+     Sample Output: 10
+
+     Sample Input : 9075
+     Sample Output: 21
+"""
+
+# n = int(input("tell me your no. -:"))
+
+# sum = 0 
+# while n > 0 :
+#     digit = num%10
+#     sum += digit
+#     num = num//10
+# print("sum=" , sum)
+
+
+"""
+Q12. Take a number n as input. Print the sum of all digits
+     of that number.
+
+     Sample Input : 1234
+     Sample Output: 10
+
+     Sample Input : 9075
+     Sample Output: 21
+"""
+
+# n = int(input("tell me your no. -:"))
+# for i in range(1,n+1):
+#     if n%i==0:
+#         print(i)
+
+"""
+Q13. Write a program that takes a number and prints all its
+     factors.
+
+     Sample Input : 12
+     Sample Output: 1 2 3 4 6 12
+
+     Sample Input : 7
+     Sample Output: 1 7"""
+
+# n = int(input("tell me your no. -:"))
+
+# for i in range(1,n+1):
+#     if n%i==0:
+#         print(i)
+
+"""
+Q14. Take 10 numbers as input using a loop. Print the largest
+     and smallest among them without using max() or min().
+
+     Sample Input : 4 7 1 9 3 6 2 8 5 10
+     Sample Output:
+     Largest  = 10
+     Smallest = 1"""
+
+# n = int(input("tell me your number ;- "))
+
+# largest = n
+# smallest =n
+
+# for i in range (n,n+1):
+#     n = int(input(f"enter number{i}: "))
+
+#     if num>largest :
+#         largest = num
+
+#     if num<smallest:
+#         smallest = num
+# print("largest=", largest)
+# print("smallest", smallest)
+
+# n = int(input("tell me your no."))
+# largest = n 
+# smallest=n
+# for i in range(n,n+1):
+#     n = int(input(f"tell me your no.{i} -:"))
+#     if num>largest:
+#         largest= num
+#     if num<smallest:
+#         smallest=num
+# print("largest=",largest)
+# print("smallest",smallest)
+
+"""
+Q15. Write a program to check if a number is an Armstrong number.
+     (Sum of digits each raised to power of total digit count)
+
+     Sample Input : 153
+     Sample Output: Armstrong number
+
+     Sample Input : 123
+     Sample Output: Not an Armstrong number"""
+
+#no is armstrong or not 
+# num = 153 
+# copy = num
+# power= len(str(num)) #3
+# sum = 0 
+
+# while num> 0:
+#     last = num%10 
+#     num = num//10
+#     sum = sum + last**power
+
+# if copy == sum:
+#     print(f"{copy} is a armstrong number")
+# else :
+#     print("this is not a armstrong number") 
+
+
+# num = int(input("tell me your no. -:"))
+# copy = num 
+# power = len(str(num))
+# sum = 0 
+# while num>0:
+#     last =num%10
+#     num = num//10 
+#     sum = sum+last**power 
+
+# if copy ==sum :
+#     print(f"{copy} no is armstrong")
+# else:
+#     print(f"{copy} no is not armstrong")
+
+
+"""1. Count Digits
+
+Input: 12345
+
+Logic:
+
+* Number ko repeatedly 10 se divide karo.
+* Har iteration me counter +1 karo.
+* Jab number 0 ho jaye, counter hi digits hain.
+
+"""
+i = int(input('no batao bhai :-'))
+count = 0 
+while i>0:
+    i//=10
+    count+=1
+print("digit=", count)

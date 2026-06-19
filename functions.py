@@ -120,12 +120,72 @@ add(10)"""
 
 """accept an parameter named as "n" and print factorial of using function """
 
-def fact(n:int):
+# def fact(n:int):
 
-    factz = int(input("bhai kiska factorial chiye h -"))
-    fact = 1
-    for i in range(1,n+1):
-        fact = fact * i #shorthand operator
-    return(fact)
-print(fact(5))
+#     factz = int(input("bhai kiska factorial chiye h -"))
+#     fact = 1
+#     for i in range(1,n+1):
+#         fact = fact * i #shorthand operator
+#     return(fact)
+# print(fact(5))
+
+"""5 KEYWORD ARGUMENT"""
+
+
+# def info (name,gender,age,address):
+#     print(name)
+#     print(gender)
+#     print(age)
+#     print(address)
+# info (gender='m', age = 52 , address='indore', name="tanshu")
+
+
+"""CHECK IF A NO IS A PAILLNDROM OR NOT """
+# def info (num ):
+
+
+
+
+#     num = 1221 
+#     copy = num 
+#     reverse = 0 
+
+
+#     while num > 0 : 
+#         last = num% 10
+#         reverse = reverse * 10 +last 
+#         num = num //10 
+#     if copy == reverse :
+#         print(f"{ copy} is a palindrome number")
+#     else:
+#         print (f" {copy} is not a palindrome number")
+# info(num=1221)
+
+
+
+"""recusion"""
+
+"""when a func class it self it called Recursion"""
+
+# def display(num):
+#     if num>10:
+#         return
+#     print(num)
+#     display(num+1)
+
+# display(1)
+"""  
+
+for reverse process 
+
+def display(num):
+    if num<1:
+        return
+    print(num)
+    display(num-1)
+
+display(10)"""
+
+# factorial using recussion 
+
 

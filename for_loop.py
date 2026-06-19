@@ -176,8 +176,8 @@ count = 0
 
 # prime numbers from 1 to 50 
 
-
-# num = 1024 
+ 
+# num = 102git comm 
 # num2 = str(num)
 # for i in num2 :
 #     print(i)
